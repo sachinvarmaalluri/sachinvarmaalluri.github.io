@@ -1,6 +1,6 @@
 // Site-wide settings. Edit here, then run `npm run deploy`.
 export default {
-  url: 'https://sachinvarma17.github.io',
+  url: 'https://sachinvarmaalluri.github.io',
   name: 'Sachin Varma Alluri',
   role: 'AI and robotics engineer',
   description:

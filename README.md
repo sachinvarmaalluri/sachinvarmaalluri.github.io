@@ -1,6 +1,6 @@
 # Sachin Varma Alluri: personal site
 
-Static site for https://sachinvarma17.github.io. A small Node script generates the HTML, with no packages to install. Needs Node 16.15 or newer.
+Static site for https://sachinvarmaalluri.github.io. A small Node script generates the HTML, with no packages to install. Needs Node 16.15 or newer.
 
 | Command | What it does |
 | --- | --- |
