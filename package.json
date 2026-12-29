@@ -1,0 +1,11 @@
+{
+  "name": "sachin-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "check": "node build.mjs && node scripts/check.mjs",
+    "deploy": "node build.mjs && node scripts/check.mjs && node scripts/deploy.mjs"
+  }
+}

@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1120 640" role="img" aria-labelledby="arch-t arch-d" xmlns="http://www.w3.org/2000/svg">
+<title id="arch-t">GoBot system architecture</title>
+<desc id="arch-d">Camera video and sensor readings travel from the robot to a laptop. The laptop runs perception, spatial state, a following policy and a priority controller, then sends motor commands back to the robot over UDP.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4d575c"/></marker><marker id="ak" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff7d26"/></marker></defs>
+<rect class="lane" x="0" y="0" width="1120" height="350" rx="6"/>
+<rect class="lane" x="0" y="440" width="1120" height="200" rx="6"/>
+<text class="lanelabel" x="24" y="34">Laptop with GPU</text>
+<text class="lanelabel" x="24" y="621">Robot: Raspberry Pi 5 on a PiCar-X</text>
+<g class="edge" marker-end="url(#ah)">
+<path d="M146 464V182"/><path d="M268 118H298"/><path d="M544 105H574"/><path d="M820 118H850"/>
+<path d="M220 180V270H298"/><path d="M544 270H560V155H574"/><path d="M820 270H850"/>
+<path d="M740 464V395H920V328"/><path d="M650 326V380H422V462"/>
+</g>
+<path class="edge key" d="M1010 326V452" marker-end="url(#ak)"/>
+<g class="core"><rect x="24" y="56" width="244" height="124" rx="4"/><rect x="300" y="56" width="244" height="124" rx="4"/><rect x="576" y="56" width="244" height="124" rx="4"/><rect x="852" y="56" width="244" height="270" rx="4"/></g>
+<g class="opt"><rect x="300" y="214" width="244" height="112" rx="4"/><rect x="576" y="214" width="244" height="112" rx="4"/></g>
+<g class="hw"><rect x="24" y="464" width="244" height="126" rx="4"/><rect x="300" y="464" width="244" height="126" rx="4"/><rect x="576" y="464" width="244" height="126" rx="4"/><rect x="852" y="464" width="244" height="126" rx="4"/></g>
+<g class="h"><text class="w" x="40" y="86">Perception</text><text class="w" x="316" y="86">Spatial state</text><text class="w" x="592" y="86">Following policy</text><text class="w" x="868" y="86">Priority controller</text><text x="316" y="244">Owner match (optional)</text><text x="592" y="244">Voice</text><text x="40" y="494">Camera</text><text x="316" y="494">Speaker</text><text x="592" y="494">Sensors</text><text x="868" y="494">Motion</text></g>
+<g class="b">
+<text class="d" x="40" y="112">YOLOv8s body, every frame</text><text class="d" x="40" y="134">YOLOv8s face, every 3rd</text>
+<text class="d" x="316" y="112">3 × 5 grid zone</text><text class="d" x="316" y="134">Box size, change rate,</text><text class="d" x="316" y="156">confidence</text>
+<text class="d" x="592" y="112">Rule-based by default</text><text class="d" x="592" y="134">Learned networks switch</text><text class="d" x="592" y="156">in with a keypress</text>
+<text class="d" x="868" y="112">Nine behaviors, checked</text><text class="d" x="868" y="134">in order on every frame</text><text class="d" x="868" y="172">Cliff stop outranks all</text><text class="d" x="868" y="194">others, then voice moves,</text><text class="d" x="868" y="216">hard stop, avoidance,</text><text class="d" x="868" y="238">following and search</text>
+<text x="316" y="270">FaceNet embedding,</text><text x="316" y="292">cosine similarity ≥ 0.6</text>
+<text x="592" y="270">Laptop mic, speech to text,</text><text x="592" y="292">commands or local LLM</text>
+<text x="40" y="520">5 MP OV5647 on a</text><text x="40" y="542">pan/tilt gimbal</text>
+<text x="316" y="520">Piper text to speech</text><text x="316" y="542">on the robot</text>
+<text x="592" y="520">Ultrasonic distance</text><text x="592" y="542">Three grayscale channels</text>
+<text x="868" y="520">Drive, steering and gimbal</text><text x="868" y="542">via Robot HAT V4. Motors</text><text x="868" y="564">stop after 0.7 s of silence</text>
+</g>
+<g class="l"><text x="158" y="402">MJPEG video, 10 fps</text><text x="434" y="416">Replies over UDP</text><text x="752" y="416">WebSocket, 150 ms</text><text x="1022" y="402" class="keyt">UDP, &lt;5 ms</text></g>
+</svg>
