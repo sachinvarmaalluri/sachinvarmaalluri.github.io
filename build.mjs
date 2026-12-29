@@ -28,7 +28,7 @@ const live = projects.filter((p) => p.status !== 'draft');
 const og = me.ogImage ?? live[0].ogImage;
 const page = (path, opts) => write(path, t.layout(site, { path, description: site.description, og, ...opts }));
 
-page('/', { title: `${site.name} | Robotics and Autonomous Systems`, body: t.home(site, me, live) });
+page('/', { title: `${site.name} | AI and Robotics`, body: t.home(site, me, live) });
 page('/404.html', { title: `Page not found | ${site.name}`, noindex: true, body: t.notFound() });
 for (const p of live) {
   page(`/projects/${p.slug}/`, { title: `${p.seoTitle ?? p.title} | ${site.name}`, description: p.seoDescription ?? p.summary, og: p.ogImage ?? og, type: 'article', body: t.project(site, me, p, live.filter((o) => o !== p)) });
