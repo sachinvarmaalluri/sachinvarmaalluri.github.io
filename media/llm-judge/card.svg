@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="21"><rect width="960" height="600" fill="#17305c"/>
+<g fill="#10151d"><rect x="50" y="110" width="415" height="300" rx="16"/><rect x="495" y="110" width="415" height="300" rx="16"/></g>
+<rect x="50" y="110" width="415" height="300" rx="16" fill="none" stroke="#3ddc84" stroke-width="4"/><rect x="495" y="110" width="415" height="300" rx="16" fill="none" stroke="#50648c" stroke-width="2"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="700" fill="#fff" font-size="26"><text x="76" y="158">Trace A</text><text x="521" y="158">Trace B</text></g>
+<g fill="#c3cbd8"><text x="76" y="212">i = 0   1 == 2   False</text><text x="76" y="256">i = 1   2 == 2   True</text><text x="521" y="212">i = 0   1 == 2   False</text><text x="521" y="256">i = 1   2 == 2   True</text></g>
+<text x="76" y="330" fill="#3ddc84" font-weight="700" font-size="25">return True</text><text x="521" y="330" fill="#ff8a7a" font-weight="700" font-size="25">return False</text>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle"><rect x="300" y="462" width="360" height="74" rx="37" fill="#ffc627"/><text x="480" y="509" font-size="28" font-weight="700" fill="#141a24">Judge’s verdict: A</text></g></svg>
